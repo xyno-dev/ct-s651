@@ -1,0 +1,4 @@
+(executable
+ (public_name ct-s651)
+ (name main)
+ (libraries ct_s651 str))
